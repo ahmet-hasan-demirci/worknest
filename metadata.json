@@ -1,0 +1,8 @@
+{
+  "name": "WorkNest - Akıllı Üretkenlik Asistanı",
+  "description": "Not defteri değil, kişisel üretkenlik asistanı. Akıllı iş, görev ve not yönetim sistemi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
